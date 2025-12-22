@@ -1,103 +1,134 @@
-# 👋 Hi there, I'm **Meet Bhuva!**
-
 <div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=550&lines=Code+Meets+Intelligence;Spring+Boot+%26+Flutter+Developer;Full+Stack+%2B+AI+Integration;Building+Smart%2C+Scalable+Apps)](https://git.io/typing-svg)
+
+# Hey, I'm Meet Bhuva 👋
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=I+Build+What+I+Imagine+%F0%9F%9A%80;Spring+Boot+%2B+Flutter+Developer;Full+Stack+%7C+AI+Enthusiast;Turning+Ideas+Into+Reality)](https://git.io/typing-svg)
+
+*Backend architect by day, mobile craftsman by night, AI explorer always.*
+
+[![LinkedIn](https://img.shields.io/badge/-Meet_Bhuva-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meet-bhuva-75a996333/)
+[![Gmail](https://img.shields.io/badge/-meetjbhuva@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:meetjbhuva@gmail.com)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000?style=flat&logo=vercel&logoColor=white)](https://portfolio-meet-08s-projects.vercel.app/)
+[![Profile Views](https://komarev.com/ghpvc/?username=Meet-08&color=6C63FF&style=flat)](https://github.com/Meet-08)
 
 </div>
 
 ---
 
-## 🚀 About Me  
+## 💫 Who Am I?
 
-I’m a **Spring Boot & Flutter Developer** passionate about building **smart, scalable, and user-centric applications**.  
-My expertise lies in blending solid backend engineering with sleek cross-platform experiences — and enhancing both through **AI-driven innovation**.  
+```yaml
+name: Meet Bhuva
+role: Spring Boot & Flutter Developer
+location: Gujarat, India
+education: B.E. Computer Engineering @ VGEC (2023-2027)
 
-Currently pursuing **Computer Engineering at Vishwakarma Government Engineering College (2023–2027)**, I’m constantly exploring how to bridge **traditional software systems** with **modern AI and cloud-native architectures**.  
+currently:
+  - building: AI-powered applications that solve real problems
+  - learning: Advanced system design & cloud architecture
+  - exploring: The intersection of traditional software & modern AI
 
-💡 I believe in clean design, maintainable code, and continuous learning — because great software isn’t just built once; it’s **continuously evolved**.  
+philosophy: "Great software isn't just built once — it's continuously evolved."
+```
+
+I craft **smart, scalable, and user-centric applications** by blending solid backend engineering with sleek cross-platform experiences. My passion lies in bridging **traditional software systems** with **modern AI innovations**.
 
 ---
 
-## 🛠️ Tech Stack  
+## 🧰 Arsenal
 
-### ⚙️ Backend  
+**Backend Powerhouse**
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### 🎨 Frontend  
+**Frontend Magic**
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### 📱 Mobile  
+**Mobile Craft**
+
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-### 🧠 Machine Learning & AI  
+**AI & ML**
+
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
 ---
 
-## 🏆 Achievements & Certifications  
+## 🚀 Featured Creations
 
-- 🎯 **Flipkart GRID Participant**  
-- 🥇 **Adobe India Hackathon** Participant  
-- 🧾 **Spring Framework 6 & Spring Boot 3** Certified  
-- 💻 **HackerRank Certified Java Developer**  
-- 🧠 **TensorFlow Course** Certified  
+### 🎯 Lakshya — Career Guidance Platform
+> *SIH 2025 Prototype*
 
----
+An AI-powered career guidance system helping students discover their path.
 
-## 📊 GitHub Stats  
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Meet-08&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Meet-08&theme=tokyonight&hide_border=true" height="165" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meet-08&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+`Flutter` `FastAPI` `Google Gemini API` `SQLAlchemy`
 
 ---
 
-## 🎯 What I Bring  
+### 📚 LMS — Library Management System
+> *Full-Stack Production App*
 
-✅ **Full Stack Expertise** — Strong grasp from backend architecture to mobile and web interfaces  
-✅ **AI Integration** — Merging intelligent models with traditional systems  
-✅ **Clean Code & System Design** — Focused on scalability, security, and maintainability  
-✅ **Cross-Platform Development** — Bridging web, mobile, and backend into cohesive ecosystems  
+Complete library solution with modern auth, cloud storage, and containerized deployment.
 
----
-
-## 🌟 Featured Projects  
-
-🔹 **Lakshya – Career Guidance Platform (SIH 2025 Prototype)**  
-AI-powered guidance system with **Flutter frontend + FastAPI backend**, integrated with **Google Gemini API** and **SQLAlchemy ORM**.  
-
-🔹 **LMS (Library Management System)**  
-Full-stack system using **Spring Boot 3 + MongoDB + React 19 + TypeScript**, featuring **JWT Auth, Mail Service, Cloudinary**, and **Dockerized deployment**.  
+`Spring Boot 3` `MongoDB` `React 19` `TypeScript` `JWT` `Docker` `Cloudinary`
 
 ---
 
-## 🤝 Let’s Connect  
+## 📈 GitHub Journey
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meet-bhuva-75a996333/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meetjbhuva@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-meet-08s-projects.vercel.app/)
+<img src="https://github-readme-stats.vercel.app/api?username=Meet-08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Meet-08&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF" alt="GitHub Streak" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meet-08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF" alt="Top Languages"/>
+
 </div>
 
 ---
 
+## 🏅 Achievements Unlocked
+
+| 🎯 | Achievement |
+|:--:|:--|
+| 🛒 | **Flipkart GRID** — Qualified Participant |
+| 🎨 | **Adobe India Hackathon** — Competed Nationally |
+| 🌱 | **Spring Framework 6 & Spring Boot 3** — Certified |
+| ☕ | **HackerRank Java Developer** — Certified |
+| 🧠 | **TensorFlow Developer** — Certified |
+
+---
+
+## 🎯 What I Deliver
+
+```
+✦ Full Stack Expertise     →  Backend to frontend, web to mobile
+✦ AI Integration           →  Intelligent features in practical apps  
+✦ Clean Architecture       →  Scalable, secure, maintainable code
+✦ Cross-Platform Solutions →  Unified experiences across devices
+```
+
+---
+
+## ☕ Let's Build Something
+
 <div align="center">
 
-💬 *“Code meets intelligence — because smart ideas deserve powerful execution.”*  
+**Open to internships, collaborations, and interesting conversations!**
 
-![Profile Views](https://komarev.com/ghpvc/?username=Meet-08&color=brightgreen&style=flat-square)
+Whether it's a project idea, a tech discussion, or just a coffee chat — I'm all ears.
+
+[![Let's Connect](https://img.shields.io/badge/-Let's_Connect-6C63FF?style=for-the-badge&logo=handshake&logoColor=white)](https://www.linkedin.com/in/meet-bhuva-75a996333/)
+
+---
+
+*"Code meets intelligence — because smart ideas deserve powerful execution."*
 
 </div>
