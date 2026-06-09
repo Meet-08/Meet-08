@@ -55,20 +55,46 @@ Backend-focused full-stack developer building production-ready systems with stro
 
 ## Featured Projects
 
-### Lakshya — AI Career Guidance Platform
+### Code Vault — Cloud-Native Code Snippet Platform
 
-Smart India Hackathon 2025 Prototype
-AI-driven career recommendation platform integrating ML models with real-time assessment analysis.
+Production-ready platform for storing, searching, and managing code snippets with secure authentication and cloud-native deployment.
 
-Stack: Flutter · FastAPI · Google Gemini API · SQLAlchemy
+**Highlights**
+
+* Built scalable backend services with Spring Boot, PostgreSQL, Redis caching, and JWT authentication
+* Implemented search, rate limiting, and performance optimizations for reliable API access
+* Deployed on AWS EKS using Kubernetes, Helm, ArgoCD, GitHub Actions, Ingress, and TLS-enabled infrastructure
+
+**Stack:** Spring Boot · PostgreSQL · Redis · AWS EKS · Kubernetes · Helm · ArgoCD · GitHub Actions · TanStack Start
 
 ---
 
-### LMS — Library Management System
+### Music Streaming Platform
 
-Enterprise-style full-stack system with authentication, analytics, and document management.
+Full-stack music streaming application focused on performance, offline access, and seamless cross-platform experience.
 
-Stack: Spring Boot 3 · MongoDB · React 19 · TypeScript · JWT · Docker · Cloudinary
+**Highlights**
+
+* Developed secure Flutter and Spring Boot application with playlist management and JWT authentication
+* Optimized data access using Redis caching and PostgreSQL-backed APIs
+* Implemented offline-first architecture with Hive, favorites, recently played tracks, and audio playback features
+
+**Stack:** Flutter · Riverpod · Spring Boot · PostgreSQL · Redis · Hive · JWT · Spring Security
+
+---
+
+### Lakshya — AI Career Guidance Platform
+
+AI-powered career guidance platform that analyzes assessments and generates personalized learning and career recommendations.
+
+**Highlights**
+
+* Integrated AI-driven recommendation workflows with real-time assessment analysis
+* Designed interactive career roadmaps and personalized career exploration features
+* Built scalable backend APIs and cross-platform mobile experience
+
+**Stack:** Flutter · FastAPI · Google Gemini API · SQLAlchemy · PostgreSQL
+
 
 ---
 
